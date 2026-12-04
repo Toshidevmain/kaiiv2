@@ -39,3 +39,4 @@ Then open **http://localhost:3000**
 This runs anywhere Node is supported (Render, Railway, Fly.io, a VPS, etc.).
 Vercel can host it too as a Node serverless function, but a platform built
 for long-running Node servers (Render/Railway) is the simpler fit here.
+{{}}
